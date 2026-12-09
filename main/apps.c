@@ -48,9 +48,6 @@ static const char *DEFAULT_CONFIG =
     "\"brightness\":{\"day\":60,\"night\":10,\"night_start\":\"22:00\",\"night_end\":\"07:00\"},"
     "\"display_off\":{\"enabled\":false,\"start\":\"00:00\",\"end\":\"06:00\",\"wake_minutes\":5},"
     "\"rotation\":["
-    "{\"app\":\"clock\",\"dwell\":10,\"enabled\":true,\"config\":{\"24h\":false}},"
-    "{\"app\":\"weather\",\"dwell\":10,\"enabled\":true,"
-    "\"config\":{\"latitude\":47.6141,\"longitude\":-122.1939}},"
     "{\"app\":\"ghstatus\",\"dwell\":10,\"enabled\":true,\"config\":{}}"
     "]}";
 
