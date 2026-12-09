@@ -44,14 +44,13 @@ static const int BRIGHTNESS_STEPS[] = {10, 25, 50, 75, 100};
 #define BRIGHTNESS_STEP_COUNT (sizeof(BRIGHTNESS_STEPS) / sizeof(BRIGHTNESS_STEPS[0]))
 
 static const char *DEFAULT_CONFIG =
-    "{\"timezone\":\"CET-1CEST,M3.5.0,M10.5.0/3\","
+    "{\"timezone\":\"PST8PDT,M3.2.0,M11.1.0\","
     "\"brightness\":{\"day\":60,\"night\":10,\"night_start\":\"22:00\",\"night_end\":\"07:00\"},"
     "\"display_off\":{\"enabled\":false,\"start\":\"00:00\",\"end\":\"06:00\",\"wake_minutes\":5},"
     "\"rotation\":["
-    "{\"app\":\"clock\",\"dwell\":10,\"enabled\":true,\"config\":{\"24h\":true}},"
-    "{\"app\":\"weather\",\"dwell\":10,\"enabled\":false,"
-    "\"config\":{\"latitude\":null,\"longitude\":null}},"
-    "{\"app\":\"spotify\",\"dwell\":10,\"enabled\":true,\"config\":{}}"
+    "{\"app\":\"clock\",\"dwell\":10,\"enabled\":true,\"config\":{\"24h\":false}},"
+    "{\"app\":\"weather\",\"dwell\":10,\"enabled\":true,"
+    "\"config\":{\"latitude\":47.6141,\"longitude\":-122.1939}}"
     "]}";
 
 typedef struct {
@@ -348,7 +347,7 @@ static cJSON *take_config(void) {
   cJSON *root = cJSON_Parse(s_config_json);
   s_config_changed = false;
   xSemaphoreGive(s_lock);
-  const char *tz = cfg_str(root, "timezone", "CET-1CEST,M3.5.0,M10.5.0/3");
+  const char *tz = cfg_str(root, "timezone", "PST8PDT,M3.2.0,M11.1.0");
   setenv("TZ", tz, 1);
   tzset();
 
