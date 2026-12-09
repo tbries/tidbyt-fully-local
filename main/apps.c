@@ -27,8 +27,8 @@ static const char *TAG = "apps";
 
 extern volatile int32_t isAnimating;  // gfx.c animation state (main.c)
 
-static const app_t *const APPS[] = {&app_clock, &app_weather, &app_departures,
-                                    &app_spotify, &app_message};
+static const app_t *const APPS[] = {&app_clock,   &app_weather, &app_departures,
+                                    &app_spotify, &app_message, &app_ghstatus};
 #define APP_COUNT (sizeof(APPS) / sizeof(APPS[0]))
 
 #ifdef CONFIG_DISABLE_TOUCH_DEFAULT
@@ -50,7 +50,8 @@ static const char *DEFAULT_CONFIG =
     "\"rotation\":["
     "{\"app\":\"clock\",\"dwell\":10,\"enabled\":true,\"config\":{\"24h\":false}},"
     "{\"app\":\"weather\",\"dwell\":10,\"enabled\":true,"
-    "\"config\":{\"latitude\":47.6141,\"longitude\":-122.1939}}"
+    "\"config\":{\"latitude\":47.6141,\"longitude\":-122.1939}},"
+    "{\"app\":\"ghstatus\",\"dwell\":10,\"enabled\":true,\"config\":{}}"
     "]}";
 
 typedef struct {

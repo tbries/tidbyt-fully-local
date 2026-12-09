@@ -1,0 +1,17 @@
+{
+ "status_page_id": "PQWBCZ3",
+ "impacted_services": [
+  {
+   "service_id": "PGYYAI4",
+   "impact_severity_id": "PJI16DF"
+  },
+  {
+   "service_id": "PVDBYE1",
+   "impact_severity_id": "P0LF6TY"
+  },
+  {
+   "service_id": "P49TVKY",
+   "impact_severity_id": "P7VJ1G9"
+  }
+ ]
+}

@@ -5,8 +5,6 @@
 
 #include "display.h"
 
-#define MARQUEE_MS_PER_PX 40
-
 static uint8_t s_fb[CANVAS_H][CANVAS_W][3];
 static int s_cx0 = 0, s_cy0 = 0, s_cx1 = CANVAS_W - 1, s_cy1 = CANVAS_H - 1;
 
@@ -184,10 +182,10 @@ int canvas_marquee(const font_t *font, int x0, int x1, int y, const char *text,
   }
   // Enter from the right edge, leave on the left, then start over.
   int span = band + w + 1;
-  int offset = (t_ms / MARQUEE_MS_PER_PX) % span;
+  int offset = (t_ms / CANVAS_MARQUEE_MS_PER_PX) % span;
   canvas_text(font, x1 + 1 - offset, y, text, color);
   canvas_clip_reset();
-  return span * MARQUEE_MS_PER_PX;
+  return span * CANVAS_MARQUEE_MS_PER_PX;
 }
 
 void canvas_present(void) {

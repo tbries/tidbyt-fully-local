@@ -46,6 +46,7 @@ void canvas_text_fit(const font_t *font, const char *text, int max_width,
 // Text in the band [x0, x1] that scrolls right-to-left if it does not fit,
 // t_ms since the app started. Returns how long one full scroll takes (0 if
 // the text fits and is drawn centered instead).
+#define CANVAS_MARQUEE_MS_PER_PX 40
 int canvas_marquee(const font_t *font, int x0, int x1, int y, const char *text,
                    rgb_t color, uint32_t t_ms);
 

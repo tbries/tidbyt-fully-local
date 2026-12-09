@@ -26,6 +26,7 @@ extern const app_t app_weather;
 extern const app_t app_departures;
 extern const app_t app_spotify;
 extern const app_t app_message;
+extern const app_t app_ghstatus;
 
 // Draw a title bar + scrolling message; shared by the message app and
 // notifications pushed through the API.

@@ -11,6 +11,7 @@ built-in apps; any other URL keeps the normal Tronbyt server behaviour.
 | `departures` | Transitous (DELFI incl. HVV realtime) | `stop_id`, `platform_ids`, `lines`, `rename`, `rows` |
 | `spotify` | Spotify Web API | needs a one-time login, skipped while nothing plays |
 | `message` | config | static `title`/`text`/`color` |
+| `ghstatus` | githubstatus.com | github.com + GHE.com regions (AU/EU/JP/US); cycles degraded services, `page_secs`, `demo` |
 
 Notifications (`POST /api/notify`) interrupt the rotation.
 

@@ -34,7 +34,10 @@ set(SRCS "main.c"
          "app_weather.c"
          "app_departures.c"
          "app_spotify.c"
-         "app_message.c")
+         "app_message.c"
+         "app_ghstatus.c"
+         "ghstatus_model.c"
+         "ghstatus_view.c")
 
 if(CONFIG_BOARD_TIDBYT_GEN2)
     list(APPEND SRCS "touch_control.c" "beep.c")

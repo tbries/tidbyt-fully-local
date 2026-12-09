@@ -1,0 +1,12 @@
+{
+ "impacted_services": [
+  {
+   "service_id": "PNOTREAL",
+   "impact_severity_id": "PJI16DF"
+  },
+  {
+   "service_id": "POV2XPO",
+   "impact_severity_id": "PNOSEV"
+  }
+ ]
+}
